@@ -1,0 +1,9 @@
+{
+  "name": "aikido-pr-checks-sca-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated dependency scan fixture; not installed by the application",
+  "dependencies": {
+    "jsonpath-plus": "10.2.0"
+  }
+}
